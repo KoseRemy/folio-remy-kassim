@@ -2,8 +2,8 @@
   {
     "name":  "RMIT Rover Team : GUI (contributor)",
     "type":  "Desktop App",
-    "area":  "embedded",
-    "stack": "JS · REACT · ... ",
+    "area":  "web",
+    "stack": "TS · REACT · ... ",
     "desc":  "in progress.....",
     "link":  "..."
   },
@@ -12,7 +12,7 @@
     "type": "Website",
     "area": "web",
     "stack": "",
-    "desc": "in progress.....",
+    "desc": "Visual Enhancement",
     "link": "https://csitsociety.club/"
   },
   {
