@@ -1,0 +1,21 @@
+{
+  "name": "folio-remy-kassim",
+  "version": "1.0.0",
+  "description": "Remy Kassim - Computer Science student @RMIT portfolio website",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "python3 -m http.server 8000",
+    "lint": "echo 'No linter configured for vanilla JS project'"
+  },
+  "keywords": [
+    "portfolio",
+    "three.js",
+    "web"
+  ],
+  "author": "Remy Kassim",
+  "license": "MIT",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}

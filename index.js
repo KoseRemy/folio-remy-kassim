@@ -8,6 +8,10 @@ import { setSkySphere_JPG } from "./src/SkysphereHelper.js";
 import { explode } from "./src/explodePlanet.js";
 import { wasdManual } from "./src/wasdManual.js";
 import { loadProjects } from "./src/loadProjects.js";
+import { inject } from "./analytics.js";
+
+// Initialize Vercel Web Analytics
+inject();
 
 // RENDERING FOR CSS3D OBJECTS
 const cssRenderer = new CSS3DRenderer();
