@@ -46,9 +46,9 @@ function renderProject(){
     }
   })();
 
-  // DEV OPS
-  // <p class="mx-2 px-2 border hover:font-bold hover:cursor-pointer ${query.includes(term3) ? 'font-bold border-2' : ''}" 
-  //   onClick = "select('${term3}')"> ${term3} </p>
+  // EMBEDDED -> CHUCK IT IN HTML SEGMENT BELOW TO INCLUDE IT IN OPTIONS
+          // <p class="mx-2 px-2 border hover:font-bold hover:cursor-pointer ${query.includes(term4) ? 'font-bold border-2' : ''}" 
+          //   onClick = "select('${term4}')"> ${term4} </p>
 
   let html = `
     <div class = "flex flex-row">
@@ -58,8 +58,8 @@ function renderProject(){
             onClick = "select('${term1}')"   > ${term1} </p>
           <p class="mx-2 px-2 border hover:font-bold hover:cursor-pointer ${query.includes(term2) ? 'font-bold border-2' : ''}" 
             onClick = "select('${term2}')" > ${term2} </p>
-          <p class="mx-2 px-2 border hover:font-bold hover:cursor-pointer ${query.includes(term4) ? 'font-bold border-2' : ''}" 
-            onClick = "select('${term4}')"> ${term4} </p>
+          <p class="mx-2 px-2 border hover:font-bold hover:cursor-pointer ${query.includes(term3) ? 'font-bold border-2' : ''}" 
+            onClick = "select('${term3}')"> ${term3} </p>
           <p class="mx-2 px-2 border hover:font-bold hover:cursor-pointer ${query.includes(term5) ? 'font-bold border-2' : ''}" 
             onClick = "select('${term5}')"> ${term5} </p>
           <p class="mx-2 px-2 border hover:font-bold hover:cursor-pointer ${query.includes(term6) ? 'font-bold border-2' : ''}" 
@@ -70,12 +70,12 @@ function renderProject(){
   for (const p of displayProjects) {
     html = html + `
     
-    <a class="block mb-3 cursor-pointer border-2 border-zinc-600 hover:border-white p-3 min-h-[130px] max-h-[200px]" href="${p.link}" target="_blank">
+    <a class="block mb-3 cursor-pointer border-2 ${p.featured ? "border-amber-400" : "border-zinc-600"} hover:border-white p-3 min-h-[130px] max-h-[200px]" href="${p.link}" target="_blank">
       <div class="flex flex-row">
         <div class="w-full">
           <p class="text-xl font-bold">${p.name}</p>
         </div>
-        <div class="w-[30%]">
+        <div class="w-[40%]">
           <p class="text-right "> ${p.type} </p>
         </div>
       </div>

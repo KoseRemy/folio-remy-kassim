@@ -1,27 +1,39 @@
 [
   {
+    "name":  "Home Assistant Dashboard (In progress...)",
+    "type":  "Self-hosted Web App",
+    "area":  "devops",
+    "stack": "JS · Next.js · Python · FastAPI · Docker · Ollama · CI/CD · Reverse Proxy ",
+    "desc":  "Self-hosted dashboard for a wall tablet: weather, Gmail, Calendar and transit trip options (Google Routes API), with a local AI assistant. Running in Docker on a Linux homelab.",
+    "link":  "https://github.com/KoseRemy/home-assistant",
+    "featured" : true
+  },
+  {
     "name":  "RMIT Rover Team : GUI (contributor)",
     "type":  "Desktop App",
     "area":  "web",
     "stack": "TS · REACT · ... ",
     "desc":  "in progress.....",
-    "link":  "..."
+    "link":  "...",
+    "featured" : false
   },
   {
     "name": "RMIT CSIT Society Website (contributor)",
     "type": "Website",
     "area": "web",
-    "stack": "",
-    "desc": "Visual Enhancement",
-    "link": "https://csitsociety.club/"
+    "stack": "Nuxt, Vue, TS, Three.js, EmDash CMS, Cloudflare Pages",
+    "desc": "Built Sponsors page, linked site content to a CMS via secure server-side API routes. Led site-wide visual refresh by adding animations, fixing layouts, improving three.js 3d animations and adding new visuals.",
+    "link": "https://csitsociety.club/",
+    "featured" : false
   },
   {
     "name": "Online Resume/Portfolio (👋this site)",
     "type": "Website",
     "area": "web",
-    "stack": "Three.js · JS · Tailwind CSS · HTML",
-    "desc": "Interactive online portfolio for CS and Photography.",
-    "link": "https://github.com/KoseRemy/folio-remy-kassim"
+    "stack": "Three.js - JS - Tailwind CSS - HTML",
+    "desc": "Interactive online portfolio for CS.",
+    "link": "https://github.com/KoseRemy/folio-remy-kassim",
+    "featured" : true
   },
   {
     "name": "Target History Remover",
@@ -29,7 +41,8 @@
     "area": "web",
     "stack": "JS • CSS • HTML",
     "desc": "Automatically deletes any newly visited tabs/urls containing specified banned search terms.",
-    "link": "https://github.com/KoseRemy/Target-History-Remover---chrome-extension"
+    "link": "https://github.com/KoseRemy/Target-History-Remover---chrome-extension",
+    "featured" : false
   },
   {
     "name": "Remove-it",
@@ -37,7 +50,8 @@
     "area": "web",
     "stack": "JS",
     "desc": "Recreated an extension I adored that was removed. This extension removes elements any html elements on a page via right click. works on irritating pop ups.",
-    "link": "https://github.com/KoseRemy/remove-it-chrome-extension"
+    "link": "https://github.com/KoseRemy/remove-it-chrome-extension",
+    "featured" : false
   },
   {
     "name": "Home Lab (small)",
@@ -45,7 +59,8 @@
     "area": "network",
     "stack": "Linux • SSH • Samba",
     "desc": "Self-hosted Linux server managed over SSH, network file share accessible from File Explorer.",
-    "link": "https://github.com/KoseRemy/home-lab"
+    "link": "https://github.com/KoseRemy/home-lab",
+    "featured" : false
   }
   
 ]
